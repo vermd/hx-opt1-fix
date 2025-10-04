@@ -1,0 +1,10 @@
+{
+  "name": "@hx-activities/mcq",
+  "version": "1.0.0",
+  "engine": "^0.1.0",
+  "entry": "./src/index.ts",
+  "capabilities": [
+    "scoring",
+    "nestable"
+  ]
+}

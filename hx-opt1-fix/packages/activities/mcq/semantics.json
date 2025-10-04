@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MCQ",
+  "type": "object",
+  "properties": {
+    "question": {
+      "type": "string"
+    },
+    "choices": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 2
+    },
+    "answerIndex": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "question",
+    "choices",
+    "answerIndex"
+  ]
+}
